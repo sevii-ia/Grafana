@@ -1,7 +1,7 @@
 receivers:
 - name: 'telegram'
   telegram_configs:
-  - bot_token: "7745187966:AAG36PddfZsomfIwDaE_p3ltUgwhgJt9JJo"
+  - bot_token: "YOUR_TELEGRAM_BOT_TOKEN"
     chat_id: 932781628
     send_resolved: true
 
